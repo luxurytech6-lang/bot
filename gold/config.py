@@ -1,0 +1,19 @@
+import MetaTrader5 as mt5
+
+SYMBOL = "XAUUSD"
+TIMEFRAMES = {
+    'm1': mt5.TIMEFRAME_M1,
+    'm5': mt5.TIMEFRAME_M5,
+    'm15': mt5.TIMEFRAME_M15,
+    'm30': mt5.TIMEFRAME_M30,
+    'h1': mt5.TIMEFRAME_H1,
+    'h4': mt5.TIMEFRAME_H4,
+    'd1': mt5.TIMEFRAME_D1
+}
+
+# Risk
+RISK_PER_TRADE = 0.01  # 1% of account
+MAX_DAILY_LOSS = 0.03
+STOP_LOSS_PIPS = 50
+TAKE_PROFIT_PIPS = 100  # RR 1:2
+MIN_CONFIDENCE = 0.75

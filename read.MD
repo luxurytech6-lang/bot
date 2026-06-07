@@ -1,0 +1,1 @@
+python -m pip install MetaTrader5 pandas pandas_ta numpy matplotlib plotly backtrader vectorbt python-dotenv schedule
